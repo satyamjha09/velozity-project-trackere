@@ -1,0 +1,5 @@
+{
+  "name": "Velozity Project Tracker",
+  "description": "A multi-view project management tool with custom drag-and-drop, virtual scrolling, and live collaboration indicators.",
+  "requestFramePermissions": []
+}
